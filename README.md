@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/cover-16x9.jpg" alt="404site — AEGNTCATFACE Foundation Node - Market intelligence platform disguised as a developer tool for the AEGNTIC ecosystem" width="100%" />
+</p>
+
 # 4site.pro - AEGNT_CATFACE Foundation Node
 
 ```
